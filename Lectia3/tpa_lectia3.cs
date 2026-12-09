@@ -1,26 +1,27 @@
 using System;
-namespace exemplu
+namespace Lectia3
+// namespace Exemplu
 {
-    public class myClasa
+    public class MyClasa
     {
-        public void afiseazaNumar(int Numar)
+        public void AfiseazaNumar(int numar)
         {
-            if (Numar > 0)
+            if (numar > 0)
                 Console.WriteLine("Numarul este pozitiv.");
             else
                 Console.WriteLine("Numarul este negativ.");
         }
-        private void CalculeazaSuma(int a, int b)
+        public void CalculeazaSuma(int a, int b)
         {
             int suma = a + b;
             Console.WriteLine("Suma numerelor este: " + suma);
         }
-        public static void calculeazaPRODUS(int a, int b){
+        public static void CalculeazaProdus(int a, int b){
             int produs = a * b;
             Console.WriteLine("Produsul numerelor este: " + produs);
         }
         private int var1;
-        public string NUME;
+        public string Nume;
     }
 
 
@@ -28,12 +29,12 @@ namespace exemplu
     {
         static void Main(string[] args)
         {
-            myClasa obj = new myClasa();
-            obj.afiseazaNumar(10);
-            obj.NUME = "Exemplu";
-            Console.WriteLine(obj.NUME);
+            MyClasa obj = new MyClasa();
+            obj.AfiseazaNumar(10);
+            obj.Nume = "Exemplu";
+            Console.WriteLine(obj.Nume);
             obj.CalculeazaSuma(5, 3);
-            myClasa.calculeazaPRODUS(2, 4);
+            MyClasa.CalculeazaProdus(2, 4);
             Console.ReadLine();
         }
     }
