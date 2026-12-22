@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="Lectia3/Lectia3.csproj" />
   <Project Path="Lectia4/Lectia4.csproj" />
+  <Project Path="Lectia5/Lectia5.csproj" />
   <Project Path="Lectia6/Lectia6.csproj" />
+  <Project Path="Lectia8/Lectia8.csproj" />
 </Solution>
